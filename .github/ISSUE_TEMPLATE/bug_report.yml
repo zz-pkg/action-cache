@@ -1,0 +1,30 @@
+name: Bug Report
+description: Report a problem with the zz store cache action
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: A clear description of what went wrong.
+    validations:
+      required: true
+  - type: textarea
+    id: workflow
+    attributes:
+      label: Workflow snippet
+      description: Paste the relevant part of your GitHub Actions workflow.
+      render: yaml
+    validations:
+      required: false
+  - type: dropdown
+    id: os
+    attributes:
+      label: Runner OS
+      options:
+        - ubuntu-latest
+        - macos-latest
+        - windows-latest
+    validations:
+      required: true
