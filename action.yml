@@ -1,6 +1,9 @@
 name: 'Setup zz Store Cache'
 description: 'Restores the zz content-addressable store from GitHub Cache and saves it at the end of the job when changed.'
 author: 'zz contributors'
+branding:
+  color: blue
+  icon: cloud
 
 inputs:
   store-path:
